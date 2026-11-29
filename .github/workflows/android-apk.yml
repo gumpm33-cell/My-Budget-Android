@@ -21,7 +21,14 @@ jobs:
 
       - name: Extract Android project
         run: unzip -o 'MyBudgetAndroid_Project_V1(2).zip' -d .
-
+      - name: Fix widget description resource
+        run: |
+          mkdir -p MyBudgetAndroid/app/src/main/res/values
+          cat > MyBudgetAndroid/app/src/main/res/values/strings.xml <<'EOF'
+          <resources>
+              <string name="budget_widget_description">Everyday spending overview</string>
+          </resources>
+          EOF
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:

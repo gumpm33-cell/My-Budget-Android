@@ -29,6 +29,7 @@ jobs:
               <string name="budget_widget_description">Everyday spending overview</string>
           </resources>
           EOF
+          sed -i 's/android:description="Everyday spending overview"/android:description="@string\/budget_widget_description"/' MyBudgetAndroid/app/src/main/res/xml/budget_widget_info.xml
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:

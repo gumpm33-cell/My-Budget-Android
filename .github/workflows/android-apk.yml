@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'MyBudgetAndroid_Project_V1.zip'
+      - 'MyBudgetAndroid_Project_V1(2).zip'
       - '.github/workflows/android-apk.yml'
 
 permissions:

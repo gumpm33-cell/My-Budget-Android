@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'MyBudgetAndroid_Project_V1(3).zip'
+      - 'MyBudgetAndroid_Project_V1(4).zip'
       - '.github/workflows/android-apk.yml'
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract Android project
-        run: unzip -o 'MyBudgetAndroid_Project_V1(3).zip' -d .
+        run: unzip -o 'MyBudgetAndroid_Project_V1(4).zip' -d .
       - name: Fix widget description resource
         run: |
           mkdir -p MyBudgetAndroid/app/src/main/res/values

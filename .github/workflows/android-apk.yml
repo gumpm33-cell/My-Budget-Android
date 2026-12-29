@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'My-Budget-V85-MyLife-Sync-Expanded.zip'
+      - 'My-Budget-V85-MyLife-Share-Toggle.zip'
       - '.github/workflows/android-apk.yml'
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract Android project
-        run: unzip -o 'My-Budget-V85-MyLife-Sync-Expanded.zip' -d .
+        run: unzip -o 'My-Budget-V85-MyLife-Share-Toggle.zip' -d .
       - name: Fix widget description resource
         run: |
           mkdir -p MyBudgetAndroid/app/src/main/res/values
